@@ -33,16 +33,23 @@ async function load() {
   st.ver = st.ver || 0;
   return st;
 }
-async function save(st) { st.ver++; await store.kvSet(KEY, st); }
+async function save(st) {
+  const ted = await store.kvGet(KEY);
+  if (ted && (ted.ver || 0) !== st.ver) throw chyba("Stav se mezitím změnil. Obnov stránku a zkus to znovu."); // nepřepsat cizí losování
+  st.ver++; await store.kvSet(KEY, st);
+}
 
 // kolo drand, které ještě nevyšlo (poslední + 2) → výsledek nikdo nezná dopředu
 async function budouciKolo(min) {
+  const konec = Date.now() + 16000; // i s posledním pokusem (10 s) musí skončit, než vyprší zámek (30 s)
   const latest = await L.beacon("latest");
   if (!latest) throw chyba("Veřejná náhoda drand teď neodpovídá. Zkontroluj internet a zkus to znovu.");
-  const round = Math.max(latest.round + 2, min);
+  // server drand může odpovědět se zpožděním → kolo hlídáme i podle hodin, jinak by už mohlo být venku
+  const podleHodin = Math.floor((Date.now() / 1000 - L.GENESIS) / L.PERIOD) + 1;
+  const round = Math.max(latest.round + 2, podleHodin + 2, min);
   await sleep(Math.max(0, (L.GENESIS + (round - 1) * L.PERIOD) * 1000 - Date.now()) + 300);
-  let b = null;
-  for (let i = 0; i < 8 && !b; i++) { b = await L.beacon(round); if (!b) await sleep(700); }
+  let b;
+  while (!(b = await L.beacon(round)) && Date.now() < konec) await sleep(700);
   if (!b) throw chyba("Kolo drand nepřišlo. Zkus to znovu.");
   return b;
 }
@@ -100,7 +107,7 @@ module.exports = async (req, res) => {
       if (!losOk(req)) { await store.hit(k, 900); return send(res, 401, { error: "Špatné heslo." }); }
     }
     if (b.action === "check") return send(res, 200, { ok: true });
-    if (!(await store.lock(KEY, 25))) return send(res, 409, { error: "Právě se losuje. Chvilku." });
+    if (!(await store.lock(KEY, 30))) return send(res, 409, { error: "Právě se losuje. Chvilku." });
     try {
       const st = await load();
       if (b.action === "draw" || b.action === "tady") {

@@ -59,7 +59,7 @@
         const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 2500);
         const res = await fetch(`${r}/${CHAIN}/public/${round}`, { signal: ctl.signal, cache: "no-store" });
         clearTimeout(t);
-        if (res.ok) { const j = await res.json(); if (j.randomness) return j; }
+        if (res.ok) { const j = await res.json(); if (j.randomness && (round === "latest" || j.round === round)) return j; }
       } catch (e) { /* další server */ }
     }
     return null;
@@ -68,6 +68,7 @@
   // přepočítá celý seznam od začátku; vrací pro každé losování { ok, why }
   async function verify(log, poradi, relays) {
     const out = [], taken = [];
+    let posledni = 0; // každé kolo drand musí být novější než všechna předchozí
     for (const e of log) {
       const b = await beacon(e.round, relays);
       const k = b ? await pick(b.randomness, e.no, pool(poradi, e.dano, taken)) : null;
@@ -77,8 +78,11 @@
         const c = b2 ? await pickPrize(b2.randomness, e.no, e.prizePool) : null;
         why = !b2 ? "drand neodpověděl (cena)" : b2.randomness !== e.prizeRandomness ? "jiná náhoda u ceny" : !c || c.id !== e.prizeId ? "jiná cena" : "";
       }
+      if (!why && e.no !== out.length + 1) why = "pořadí losování nesedí";
+      if (!why && (e.round <= posledni || (e.prizeRound && e.prizeRound <= e.round))) why = "kolo drand není novější než předchozí";
       out.push({ no: e.no, ok: !why, why });
       taken.push(e.number);
+      posledni = Math.max(posledni, e.round, e.prizeRound || 0);
     }
     return out;
   }
