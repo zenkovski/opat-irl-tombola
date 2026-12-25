@@ -1,6 +1,6 @@
 // Losování tomboly. STEJNÝ soubor běží na serveru (api/draw.js) i v prohlížeči (tlačítko Ověřit).
 //
-// Losy: 300 lístků s trojmístnými čísly (100–999) v pevném pořadí (losy.json, zveřejněné předem).
+// Losy: 500 lístků s čísly 001–500 v pevném pořadí (losy.json, zveřejněné předem).
 // Rozdávají se ze stohu shora; ve hře je prvních N rozdaných.
 //
 // Jak se losuje:
@@ -12,9 +12,9 @@
 //     ve hře = rozdané losy bez těch, co už padly (seřazené vzestupně)
 //     los = ve_hře[ SHA-256(náhoda + ":" + pořadí) mod počet ]
 //  4. Majitel losu se do 30 s přihlásí („je tady“), jinak se los přeskočí.
-//  5. KOLO ŠTĚSTÍ = cena, až po „je tady“, z NOVÉHO kola drand:
-//     všechna pole kola jsou stejně velká (jeden druh ceny = jedno pole, dokud nějaký kus zbývá)
-//     cena = pole[ SHA-256(náhoda + ":cena:" + pořadí) mod počet polí ]
+//  5. CENA = až po „je tady“, z NOVÉHO kola drand. Každý zbývající KUS ceny má stejnou šanci
+//     (druh, kterého zbývá víc kusů, padá častěji). Los číslo k = k-tý kus v řadě druhů:
+//     cena = kus[ SHA-256(náhoda + ":cena:" + pořadí) mod počet_zbývajících_kusů ]
 (function (root) {
   const CHAIN = "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971"; // drand quicknet (kolo každé 3 s)
   const GENESIS = 1692803367, PERIOD = 3;
@@ -43,13 +43,14 @@
     return prizes.map(p => ({ id: p.id, name: p.name, short: p.short || "", left: Math.max(0, p.qty - log.filter(e => e.prizeId === p.id).length) }));
   }
 
-  // pole kola = druhy cen, kterých ještě něco zbývá; všechna stejně velká
+  // pole = druhy cen, kterých ještě něco zbývá; `left` = kolik kusů (chybí-li u starého záznamu, bere se 1)
   async function pickPrize(randomness, no, pole) {
     if (!pole.length) return null;
-    const hash = await sha256hex(randomness + ":cena:" + no), h = BigInt("0x" + hash), n = BigInt(pole.length);
-    const index = Number(h % n);
-    const kde = Number((h / n) % 1000n) / 1000; // kde v poli se kolo zastaví (jen vzhled)
-    return { hash, index, kde, id: pole[index].id, name: pole[index].name };
+    const hash = await sha256hex(randomness + ":cena:" + no), h = BigInt("0x" + hash);
+    const kusy = pole.map(x => Math.max(1, x.left || 1)), celkem = kusy.reduce((a, b) => a + b, 0);
+    let r = Number(h % BigInt(celkem)), index = 0;
+    while (r >= kusy[index]) r -= kusy[index++];
+    return { hash, index, id: pole[index].id, name: pole[index].name };
   }
 
   // jedno kolo drand; round = číslo nebo "latest"; zkouší víc nezávislých serverů

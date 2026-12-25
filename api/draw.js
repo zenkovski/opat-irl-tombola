@@ -1,6 +1,6 @@
-// v28: losování tomboly ve dvou krocích.
+// v28: losování tomboly ve dvou krocích (v33: bez kola štěstí, losy 001–500).
 //  1. "draw"  → hrací automat vybere číslo losu (stav "ceka").
-//  2. "tady"  → majitel se přihlásil → kolo štěstí vybere cenu z NOVÉHO kola drand (stav "tady").
+//  2. "tady"  → majitel se přihlásil → cena se vybere z NOVÉHO kola drand, každý zbývající kus stejná šance (stav "tady").
 //     "pryc"  → nikdo se nepřihlásil do 30 s → los se přeskočí (stav "pryc").
 // GET = veřejný stav (kdokoli vidí a může ověřit) · GET ?img=ID = fotka ceny.
 // POST (heslo adminu v x-admin) {action:"draw"|"tady"|"pryc"|"config"|"prize"|"prizeDel"|"reset"|"check"}.
@@ -8,48 +8,63 @@ const L = require("../losovani-core.js");
 const LOSY = require("../losy.json").poradi;
 const { store } = require("../lib/store");
 const crypto = require("crypto");
-const { body, send, adminOk, ip } = require("../lib/util");
+const { body, send, adminGate, eq } = require("../lib/util");
 
 const KEY = "draw", IMG = id => "draw:img:" + id;
 // Bez hesla (true) smí losovat, „je tady“ a „skip“ kdokoli s odkazem. Teď vypnuté: Lukáš chce dočasné heslo.
 const BEZ_HESLA = false, VOLNE_AKCE = ["draw", "tady", "pryc"];
 // v31: heslo k losování = env LOS_HESLO (dočasné, jen ve Vercelu a .env). Heslo adminu platí taky.
 function losOk(req) {
-  if (adminOk(req)) return true;
   const pw = process.env.LOS_HESLO || "", got = String(req.headers["x-admin"] || "");
-  if (!pw || !got) return false;
-  return crypto.timingSafeEqual(crypto.createHash("sha256").update(pw).digest(), crypto.createHash("sha256").update(got).digest());
+  return !!pw && !!got && eq(pw, got);
 }
-const DEMO = ["Freespiny za tisíce Kč", "Stírací los", "Merch", "Alkohol"];
-const empty = () => ({ ver: 0, cfg: { dano: LOSY.length }, prizes: DEMO.map((name, i) => ({ id: "p" + (i + 1), name, short: "", qty: 1, img: 0 })), log: [], resets: [] });
+// v33 (29. 10.): ceny tomboly. `foto` = soubor ve složce webu (assets/ceny/…, dělá ../tombola_ceny_fotky.py);
+// fotka nahraná v adminu („Ceny“) má přednost. Úprava cen/kusů/názvů: na webu tlačítko „Ceny“ (klávesa O + heslo).
+// Změníš-li seznam tady v kódu, zvyš SADA — jednou se tím ceny a losování vrátí na tento výchozí stav.
+const SADA = "2026-10-29";
+const DEFAULT_CENY = [
+  ["fs1000", "Freespiny 1 000 Kč od casinoakce", 3, "fs-1000"],
+  ["los1000", "Stírací los 1 000 Kč", 1, "los-1000"],
+  ["cash500", "500 Kč na účet / cash", 2, "cash-500"],
+  ["los500", "Stírací los 500 Kč", 1, "los-500"],
+  ["los300", "Stírací los 300 Kč", 1, "los-300"],
+  ["los200", "Stírací los 200 Kč", 2, "los-200"],
+  ["los100", "Stírací los 100 Kč", 1, "los-100"],
+  ["avanti", "Podepsaná flaška Avanti od Opata", 3, "avanti"],
+  ["vstup", "Vstup zdarma na další IRL Show", 3, "vstup"],
+  ["chupito", "Poukaz na 5× Chupito od Animebaru", 10, "chupito"],
+  ["kondomy", "Kondomy", 3, "kondomy"],
+  ["bonbony", "Bonbony", 5, "bonbony"],
+  ["lizatka", "Lízátka", 5, "lizatka"],
+];
+const defaultCeny = () => DEFAULT_CENY.map(([id, name, qty, f]) => ({ id, name, short: "", qty, img: 0, foto: `assets/ceny/${f}.webp` }));
+const empty = () => ({ ver: 0, sada: SADA, cfg: { dano: LOSY.length }, prizes: defaultCeny(), log: [], resets: [] });
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const newId = () => "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 const chyba = msg => Object.assign(new Error(msg), { msg });
 
 async function load() {
   const st = (await store.kvGet(KEY)) || empty();
-  if (!st.prizes) st.prizes = empty().prizes;
-  if (!st.cfg || !st.cfg.dano) { st.cfg = { dano: LOSY.length }; st.log = []; } // v28: nové číslování losů → staré zkoušky pryč
+  if (st.sada !== SADA) { st.sada = SADA; st.prizes = defaultCeny(); st.cfg = { dano: LOSY.length }; st.log = []; } // v33: nová čísla losů i ceny → staré zkoušky pryč
+  if (!st.prizes) st.prizes = defaultCeny();
+  if (!st.cfg || !st.cfg.dano) { st.cfg = { dano: LOSY.length }; st.log = []; }
   st.ver = st.ver || 0;
+  // v34: los, který se do 45 s nepřihlásil (okno má 30 s + pár s na přenos), server sám přeskočí. Kdyby ovládací stránka
+  // zamrzla nebo se odhlásila, losování se tím samo odblokuje. ver+1 → diváci změnu poznají (ukládá se při dalším zápisu).
+  const last = st.log[st.log.length - 1];
+  if (last && last.stav === "ceka" && Date.now() - last.ts > 45000) { last.stav = "pryc"; last.auto = true; st.ver++; }
   return st;
 }
-async function save(st) {
-  const ted = await store.kvGet(KEY);
-  if (ted && (ted.ver || 0) !== st.ver) throw chyba("Stav se mezitím změnil. Obnov stránku a zkus to znovu."); // nepřepsat cizí losování
-  st.ver++; await store.kvSet(KEY, st);
-}
+async function save(st) { st.ver++; await store.kvSet(KEY, st); }
 
 // kolo drand, které ještě nevyšlo (poslední + 2) → výsledek nikdo nezná dopředu
 async function budouciKolo(min) {
-  const konec = Date.now() + 16000; // i s posledním pokusem (10 s) musí skončit, než vyprší zámek (30 s)
   const latest = await L.beacon("latest");
   if (!latest) throw chyba("Veřejná náhoda drand teď neodpovídá. Zkontroluj internet a zkus to znovu.");
-  // server drand může odpovědět se zpožděním → kolo hlídáme i podle hodin, jinak by už mohlo být venku
-  const podleHodin = Math.floor((Date.now() / 1000 - L.GENESIS) / L.PERIOD) + 1;
-  const round = Math.max(latest.round + 2, podleHodin + 2, min);
+  const round = Math.max(latest.round + 2, min);
   await sleep(Math.max(0, (L.GENESIS + (round - 1) * L.PERIOD) * 1000 - Date.now()) + 300);
-  let b;
-  while (!(b = await L.beacon(round)) && Date.now() < konec) await sleep(700);
+  let b = null;
+  for (let i = 0; i < 8 && !b; i++) { b = await L.beacon(round); if (!b) await sleep(700); }
   if (!b) throw chyba("Kolo drand nepřišlo. Zkus to znovu.");
   return b;
 }
@@ -70,12 +85,12 @@ async function draw(st) {
 }
 
 async function tady(st, e) {
-  const pole = L.prizesLeft(st.prizes, st.log).filter(x => x.left > 0).map(x => ({ id: x.id, name: x.name, short: x.short }));
+  const pole = L.prizesLeft(st.prizes, st.log).filter(x => x.left > 0).map(x => ({ id: x.id, name: x.name, short: x.short, left: x.left }));
   e.stav = "tady"; e.tadyTs = Date.now();
   if (!pole.length) return e; // ceny došly
   const b = await budouciKolo(posledniKolo(st) + 1);
   const c = await L.pickPrize(b.randomness, e.no, pole);
-  Object.assign(e, { prizeRound: b.round, prizeRandomness: b.randomness, prizePool: pole, prizeHash: c.hash, prizeIndex: c.index, prizeKde: c.kde, prizeId: c.id, prize: c.name });
+  Object.assign(e, { prizeRound: b.round, prizeRandomness: b.randomness, prizePool: pole, prizeHash: c.hash, prizeIndex: c.index, prizeId: c.id, prize: c.name });
   return e;
 }
 
@@ -102,12 +117,11 @@ module.exports = async (req, res) => {
 
     const b = await body(req);
     if (!(BEZ_HESLA && VOLNE_AKCE.includes(b.action))) {
-      const k = "adm:" + ip(req);
-      if ((await store.hits(k)) >= 20) return send(res, 429, { error: "Moc špatných pokusů. Zkus to za 15 minut." });
-      if (!losOk(req)) { await store.hit(k, 900); return send(res, 401, { error: "Špatné heslo." }); }
+      const stop = await adminGate(req, losOk); // heslo adminu nebo LOS_HESLO, stejný bezpečnostní režim
+      if (stop) return send(res, stop[0], { error: stop[1] });
     }
     if (b.action === "check") return send(res, 200, { ok: true });
-    if (!(await store.lock(KEY, 30))) return send(res, 409, { error: "Právě se losuje. Chvilku." });
+    if (!(await store.lock(KEY, 25))) return send(res, 409, { error: "Právě se losuje. Chvilku." });
     try {
       const st = await load();
       if (b.action === "draw" || b.action === "tady") {

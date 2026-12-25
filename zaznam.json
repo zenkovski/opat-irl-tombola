@@ -1,0 +1,1949 @@
+{
+ "zdroj": "https://opat-irl.cz/api/draw",
+ "stazeno": "2026-12-25",
+ "resets": [
+  1792090949090,
+  1792092210271,
+  1792092483891,
+  1792950647875,
+  1793372273881,
+  1793389063706
+ ],
+ "log": [
+  {
+   "no": 1,
+   "round": 33532207,
+   "randomness": "7cb036df54da27ef8441095e7bcd8aa7ec945c218564463fc8a295c72a934897",
+   "dano": 500,
+   "poolSize": 500,
+   "hash": "2709ae84c7194f1d13be11862a3f35d039554c7d42acbcd55819ab3e75e66e58",
+   "index": 260,
+   "number": 261,
+   "stav": "pryc",
+   "ts": 1793399985455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 2,
+   "round": 33532221,
+   "randomness": "2b00b355f9a7b498dd413b346af7e6c0856b57805caa8e4aed777542040d00ce",
+   "dano": 500,
+   "poolSize": 499,
+   "hash": "7890a4c8c7f3043bea7cf4fdaf12b743a24003caeb248335dedf2d5da799ef2f",
+   "index": 104,
+   "number": 105,
+   "stav": "pryc",
+   "ts": 1793400027451,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 3,
+   "round": 33532236,
+   "randomness": "3e05601022c5713e272f599594b7b55e770ce5eb007b0f0dd809a0b8c166e5bb",
+   "dano": 500,
+   "poolSize": 498,
+   "hash": "976f28dbb8d08c92403380bcd8110b171af44070722667df96778a9c8abfdb9c",
+   "index": 314,
+   "number": 317,
+   "stav": "pryc",
+   "ts": 1793400072907,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 4,
+   "round": 33532251,
+   "randomness": "8ea25aaee8e41617448284054e100caf017bfad605440f6c429b8f9b9ad70abb",
+   "dano": 500,
+   "poolSize": 497,
+   "hash": "af2ce007d23d1e0cdcbf6a5b6267ef239610976e333d239b439fa895c3313fb9",
+   "index": 398,
+   "number": 402,
+   "stav": "pryc",
+   "ts": 1793400117918,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 5,
+   "round": 33532266,
+   "randomness": "e02357056647ccbfafb3586723f329bcc618fa72fdf29119c4219c78ba3b6201",
+   "dano": 500,
+   "poolSize": 496,
+   "hash": "a80484434357cd0bb11210a37992ccc3c8abc16bd57544670dc637250caab041",
+   "index": 97,
+   "number": 98,
+   "stav": "pryc",
+   "ts": 1793400162914,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 6,
+   "round": 33532281,
+   "randomness": "72ccdc8385681c5579fcfee7f9c2b5b0bf74da023a66d4ce6b90aefaad3eb4b2",
+   "dano": 500,
+   "poolSize": 495,
+   "hash": "94d33f28229d74122e8dbbd664a4d95440023e0dcb8b69625395f00b00a5704e",
+   "index": 314,
+   "number": 319,
+   "stav": "pryc",
+   "ts": 1793400207908,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 7,
+   "round": 33532295,
+   "randomness": "80779f964c394b31da65e51248cc21daaa7035b25957e813c74e9f52405dfbbe",
+   "dano": 500,
+   "poolSize": 494,
+   "hash": "47972362c4a2b64313d4f02b9171c9208457abc042fa9939d8e76da78e5bc490",
+   "index": 50,
+   "number": 51,
+   "stav": "pryc",
+   "ts": 1793400249457,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 8,
+   "round": 33532311,
+   "randomness": "858423966e494c12df1cc0b9e1e903605bad78c9ab698123948a2ec7a731b9f0",
+   "dano": 500,
+   "poolSize": 493,
+   "hash": "82bdb22c5d80945ac5aabe8e3cea5a021518ab6e4a665636bee9adcce7d3de98",
+   "index": 263,
+   "number": 268,
+   "stav": "pryc",
+   "ts": 1793400297455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 9,
+   "round": 33532320,
+   "randomness": "10089fe1bb96d459d1ed07062336d8de5a16cd357d9a3b0822f990eedb5023d8",
+   "dano": 500,
+   "poolSize": 492,
+   "hash": "703756910186667afffdc18c53523735b2609853ce8d68c2736a6adf2af4d32e",
+   "index": 158,
+   "number": 162,
+   "stav": "pryc",
+   "ts": 1793400324923,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 10,
+   "round": 33532329,
+   "randomness": "0ca590e82940a9d8b5a645d3cb175556de4017c95ba29a7e7dd364701c9ca4d2",
+   "dano": 500,
+   "poolSize": 491,
+   "hash": "0c8d9368492613d4e72dd091ee7e0355573acffacacc827501f307bec5688b18",
+   "index": 150,
+   "number": 154,
+   "stav": "pryc",
+   "ts": 1793400351923,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 11,
+   "round": 33532337,
+   "randomness": "3a0ec5e8c6146589a9aaf61964e6477b3f75d6ab5fe9445f3ed33af8af3392d8",
+   "dano": 500,
+   "poolSize": 490,
+   "hash": "e54271c3f89917a1e8b4cce373c4e5553fc2456e9765d77c3a02391630bf5ab0",
+   "index": 322,
+   "number": 332,
+   "stav": "pryc",
+   "ts": 1793400375455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 12,
+   "round": 33532345,
+   "randomness": "21a92852ac6023e339dd9b2016e8ffa505ef7516caf1455240e55d62c92b37a0",
+   "dano": 500,
+   "poolSize": 489,
+   "hash": "226f3a2792d455c6d97cacffb7c3b2877c67cbb6d551108fd2e23d2054332bc1",
+   "index": 149,
+   "number": 153,
+   "stav": "pryc",
+   "ts": 1793400399454,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 13,
+   "round": 33532354,
+   "randomness": "aba902d60bf686f305cafc95aab87d93dad6c95588f2777a1d2203881356d192",
+   "dano": 500,
+   "poolSize": 488,
+   "hash": "3a896e2a19218b107f241ba452200bb1b7f73fbeaec0d33fc570108d0bafa024",
+   "index": 172,
+   "number": 179,
+   "stav": "pryc",
+   "ts": 1793400426912,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 14,
+   "round": 33532362,
+   "randomness": "9225300c04729ef2fba648f2d31b500b4903e84b7cd11653abc78c48acab7089",
+   "dano": 500,
+   "poolSize": 487,
+   "hash": "af8d06b89eb6f1c974241e0d8da0f87fd925a51480930db3b746b3a60c354391",
+   "index": 155,
+   "number": 161,
+   "stav": "pryc",
+   "ts": 1793400450453,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 15,
+   "round": 33532371,
+   "randomness": "eb2037af37ed7c063694244f1b7b0ae4ee5d4190828ab095af43efb7294507ed",
+   "dano": 500,
+   "poolSize": 486,
+   "hash": "43eacd246c06e58f6ca440090b6c2644e40e8ada9a053ccad86172e749efe44f",
+   "index": 279,
+   "number": 290,
+   "stav": "pryc",
+   "ts": 1793400477921,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 16,
+   "round": 33532379,
+   "randomness": "2f1308de15771f60d280727d243d1a32ead9a6e5e2cf68d714686dd120f70232",
+   "dano": 500,
+   "poolSize": 485,
+   "hash": "77cbe7f3c1397dab4ae258037c12413d00236439b477834aed1aa7905d071310",
+   "index": 246,
+   "number": 255,
+   "stav": "tady",
+   "ts": 1793400501905,
+   "prizeId": "avanti",
+   "prize": "Podepsaná flaška Avanti od Opata",
+   "tadyTs": 1793400519789,
+   "prizeRound": 33532387,
+   "prizeRandomness": "1f675cfcf4f30074ae9d74a937ce8d3ccf19dc48b2df26c384fb8e03470908f5",
+   "prizePool": [
+    {
+     "id": "fs1000",
+     "name": "Freespiny 1 000 Kč od casinoakce",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los500",
+     "name": "Stírací los 500 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los300",
+     "name": "Stírací los 300 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los200",
+     "name": "Stírací los 200 Kč",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 10
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "73448a1a8c77d8cfa48c440ea976def2a694f99dd6573e54da60cdb6283fbfcc",
+   "prizeIndex": 7
+  },
+  {
+   "no": 17,
+   "round": 33532402,
+   "randomness": "381f506b830d5491b0166f4192b19b543e18c65d58885f75e52ac79d23aded4d",
+   "dano": 500,
+   "poolSize": 484,
+   "hash": "3e1573b436b09ca726ccb112523a25258bce168478788a38342a16b5b2fc3f4a",
+   "index": 130,
+   "number": 134,
+   "stav": "pryc",
+   "ts": 1793400570455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 18,
+   "round": 33532409,
+   "randomness": "fbb8cf5b00d811cab0b8513921e51bb901b6dc7a331ebd3e8b817d232ce5fb06",
+   "dano": 500,
+   "poolSize": 483,
+   "hash": "ccb9686aaad8856b871632151dd066493542d31a9ee92efd569aed187ce9676b",
+   "index": 475,
+   "number": 493,
+   "stav": "pryc",
+   "ts": 1793400591453,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 19,
+   "round": 33532417,
+   "randomness": "30ba6bb29d812ac6ddde851e62724acbaeb90bbe7b8baddeeaea9b476b163ff6",
+   "dano": 500,
+   "poolSize": 482,
+   "hash": "9879aa24cdde01226bccbbed4ab1fadf62104811f66dbaee8519466e165a709f",
+   "index": 33,
+   "number": 34,
+   "stav": "tady",
+   "ts": 1793400615920,
+   "prizeId": "chupito",
+   "prize": "Poukaz na 5× Chupito od Animebaru",
+   "tadyTs": 1793400634399,
+   "prizeRound": 33532425,
+   "prizeRandomness": "9cf6d08258226475dedf506686a38427063eca780986e4277c7c6ffb0eaca6bd",
+   "prizePool": [
+    {
+     "id": "fs1000",
+     "name": "Freespiny 1 000 Kč od casinoakce",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los500",
+     "name": "Stírací los 500 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los300",
+     "name": "Stírací los 300 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los200",
+     "name": "Stírací los 200 Kč",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 10
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "162310f029bed27d384ce2b82f0a0db0cb64688227f8bb18fab35a9c683c12f9",
+   "prizeIndex": 9
+  },
+  {
+   "no": 20,
+   "round": 33532437,
+   "randomness": "c1fc0d6d0da6779a4a06f795464ffc08e1471e31e7c90529362277d3a8429e14",
+   "dano": 500,
+   "poolSize": 481,
+   "hash": "c130cf5703a03a460ac865c5f62b57b6bdd6f2193a1b42a5d9150d6f9ad0f813",
+   "index": 91,
+   "number": 94,
+   "stav": "pryc",
+   "ts": 1793400675453,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 21,
+   "round": 33532444,
+   "randomness": "c2b7e57b2c43eed897077db1afc84d17724e27417aea80f7dc7617d52784a43e",
+   "dano": 500,
+   "poolSize": 480,
+   "hash": "7f49135c25b3f0969952179eedb7f2a63996a9a778cdfefa9dbabc7928598c76",
+   "index": 342,
+   "number": 361,
+   "stav": "pryc",
+   "ts": 1793400696455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 22,
+   "round": 33532452,
+   "randomness": "1eef0da7e98ebc7fb20355a40ef8ad8ebe950d87dba381cb3cc6884b389d6cbb",
+   "dano": 500,
+   "poolSize": 479,
+   "hash": "e6a8174d611665cb549808b0b71ed412463476d3e6cb0f34bbee83d3b489fd8a",
+   "index": 16,
+   "number": 17,
+   "stav": "pryc",
+   "ts": 1793400720455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 23,
+   "round": 33532460,
+   "randomness": "fc76e4afa6f9dabb03c3d4d44f524139b3c6035d6deccd68e1edefde8b484011",
+   "dano": 500,
+   "poolSize": 478,
+   "hash": "dd45fd16e4390f0d1407e39ce529a1e2f1eb9f136deb1e97bb4d862067661340",
+   "index": 216,
+   "number": 229,
+   "stav": "pryc",
+   "ts": 1793400744454,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 24,
+   "round": 33532469,
+   "randomness": "bae9690264fe39e418c6308fba3923af79da58f8e6defeb2f7a2bb516f7d2437",
+   "dano": 500,
+   "poolSize": 477,
+   "hash": "41006d8fa5a286524b54ae625f35dcceb3f906e61bc41862f9e9b946bf35f19a",
+   "index": 200,
+   "number": 213,
+   "stav": "pryc",
+   "ts": 1793400771905,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 25,
+   "round": 33532477,
+   "randomness": "075e8060a9555f0d189fe1f7cc1c22ea3576f9eff67b0e6c5e976bfa7797be7c",
+   "dano": 500,
+   "poolSize": 476,
+   "hash": "81dba16c55b504455de4b1bb9981969708d65c260fc805898c3ea13036a43545",
+   "index": 301,
+   "number": 322,
+   "stav": "pryc",
+   "ts": 1793400795905,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 26,
+   "round": 33532486,
+   "randomness": "f9ca4a51df34c33a320a30972e4af601e45a9587dadede7eb724baff5c4b1227",
+   "dano": 500,
+   "poolSize": 475,
+   "hash": "58e1b6242c0b9575269af7f1d5587579ecc806ae28ea13ba9f8672d5558f3f06",
+   "index": 378,
+   "number": 403,
+   "stav": "pryc",
+   "ts": 1793400822455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 27,
+   "round": 33532494,
+   "randomness": "94ac7ce8df18354f68c334c815bcbda0ed48f89e97872c9f40e948e1d5e16043",
+   "dano": 500,
+   "poolSize": 474,
+   "hash": "b668c43c2165a6f5ee4cc5ec038622cdd0aafb7e96877424e5fe46a255c5df1a",
+   "index": 214,
+   "number": 228,
+   "stav": "pryc",
+   "ts": 1793400846916,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 28,
+   "round": 33532502,
+   "randomness": "3311bb02e2f7c3a88d83233d82a584fa4fe021c3b23e251277ba76e8196560cf",
+   "dano": 500,
+   "poolSize": 473,
+   "hash": "2c70122ccacfee83616f58278a446895873702012d491e0c8793c1918f9fff6a",
+   "index": 213,
+   "number": 227,
+   "stav": "pryc",
+   "ts": 1793400870453,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 29,
+   "round": 33532515,
+   "randomness": "f6b1d07624e50dcc8ad9aae763c8bd90d28f7c9e5253702bbec4e9fe3767fc8f",
+   "dano": 500,
+   "poolSize": 472,
+   "hash": "c77dce920c692ae56b4c35c32b78d152a65ae39730b941bd2cc0ecd0d42bcd03",
+   "index": 99,
+   "number": 106,
+   "stav": "pryc",
+   "ts": 1793400909917,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 30,
+   "round": 33532524,
+   "randomness": "c6fb5f7c3d54686025af9bc80d9fea74c8a6d5e309572ffd5f4b5f3be5b89844",
+   "dano": 500,
+   "poolSize": 471,
+   "hash": "9d4a21a1271e0c3c96056a61aea9a7f7b0db044f0c5c43d057200523e27342af",
+   "index": 411,
+   "number": 440,
+   "stav": "pryc",
+   "ts": 1793400936913,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 31,
+   "round": 33532536,
+   "randomness": "bb4bcaf89d4b641984607f9d356bd17d910f49cd928ff9f2ea764c005da1a061",
+   "dano": 500,
+   "poolSize": 470,
+   "hash": "92437affa935943e00a138529b3e02dc94e9822df04398be95d688b7673e1125",
+   "index": 21,
+   "number": 23,
+   "stav": "tady",
+   "ts": 1793400972919,
+   "prizeId": "kondomy",
+   "prize": "Kondomy",
+   "tadyTs": 1793400989028,
+   "prizeRound": 33532543,
+   "prizeRandomness": "a0964995b0eb9d4306566c679e05c7961dc80ef7f20d208d6d4d60236bdb5c2e",
+   "prizePool": [
+    {
+     "id": "fs1000",
+     "name": "Freespiny 1 000 Kč od casinoakce",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los500",
+     "name": "Stírací los 500 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los300",
+     "name": "Stírací los 300 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los200",
+     "name": "Stírací los 200 Kč",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 9
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "6571796bd9248926b8f2735370c7c53a51dc846781e66bb46bb861460ffbf5eb",
+   "prizeIndex": 10
+  },
+  {
+   "no": 32,
+   "round": 33532552,
+   "randomness": "713afef834eb45f04e52b2aadfb998a1ead01034c3db7b0fbc667ad32623c975",
+   "dano": 500,
+   "poolSize": 469,
+   "hash": "7bf043fec7df8b1d4aad4deb3346e81d8d66a5e5d168cadb4fca453a11441a1e",
+   "index": 311,
+   "number": 338,
+   "stav": "tady",
+   "ts": 1793401020455,
+   "prizeId": "chupito",
+   "prize": "Poukaz na 5× Chupito od Animebaru",
+   "tadyTs": 1793401048791,
+   "prizeRound": 33532563,
+   "prizeRandomness": "3f324623b07fb9df6e77abe0925cd6954ee6d7a602d3b143084c42396008c4b1",
+   "prizePool": [
+    {
+     "id": "fs1000",
+     "name": "Freespiny 1 000 Kč od casinoakce",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los500",
+     "name": "Stírací los 500 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los300",
+     "name": "Stírací los 300 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los200",
+     "name": "Stírací los 200 Kč",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 9
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "89d6ee1670f7151e3c3ee48a1aa0129d78a141cc85e1f9d04754c75f3bf080fb",
+   "prizeIndex": 9
+  },
+  {
+   "no": 33,
+   "round": 33532573,
+   "randomness": "251ebcbb61f0ee268a877465753599a5cea1e7de9741acee5e440b9658898e70",
+   "dano": 500,
+   "poolSize": 468,
+   "hash": "3708e8cfc85c0c3252259c77e95399ce9fac207a73f4f4f65d09a010771ac838",
+   "index": 44,
+   "number": 48,
+   "stav": "pryc",
+   "ts": 1793401083455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 34,
+   "round": 33532604,
+   "randomness": "9d3f85dc28210b45ea398b5321a44f23e5e76958fd89d55c4f0e55b1586fc643",
+   "dano": 500,
+   "poolSize": 467,
+   "hash": "69692e7101618eaac3501a71c79e08ffef6ba9b1a478c512cc8d0e36f30abef1",
+   "index": 17,
+   "number": 19,
+   "stav": "tady",
+   "ts": 1793401176455,
+   "prizeId": "fs1000",
+   "prize": "Freespiny 1 000 Kč od casinoakce",
+   "tadyTs": 1793401186332,
+   "prizeRound": 33532609,
+   "prizeRandomness": "75fe0d8de8ab9a5cf2e67babd9747629d1e266a6a691267c0fb17d7dbbdd60ba",
+   "prizePool": [
+    {
+     "id": "fs1000",
+     "name": "Freespiny 1 000 Kč od casinoakce",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los500",
+     "name": "Stírací los 500 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los300",
+     "name": "Stírací los 300 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los200",
+     "name": "Stírací los 200 Kč",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 8
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "4114eb87285c4b4abbcd616524258c14271002f4bfe25f63861719af4e69a986",
+   "prizeIndex": 0
+  },
+  {
+   "no": 35,
+   "round": 33532652,
+   "randomness": "7ec813fbf8b55a18dd8ac3a469fd480eeb5f4e85224b9ba93bcb69ad04e2da39",
+   "dano": 500,
+   "poolSize": 466,
+   "hash": "452e3d0e682bae56d76e0684211192cd2faedf73323118bdc5deb34ef928a72b",
+   "index": 349,
+   "number": 380,
+   "stav": "pryc",
+   "ts": 1793401320452,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 36,
+   "round": 33532670,
+   "randomness": "a00abb68feb53362011f33955ee2fd2be88367c8313afa8a2bf8ba03bef56133",
+   "dano": 500,
+   "poolSize": 465,
+   "hash": "3e1102f04026abc9177d50f04c211cae6d8f9a88e68e89e330bd2315baa91f5b",
+   "index": 232,
+   "number": 253,
+   "stav": "tady",
+   "ts": 1793401374920,
+   "prizeId": "chupito",
+   "prize": "Poukaz na 5× Chupito od Animebaru",
+   "tadyTs": 1793401405306,
+   "prizeRound": 33532682,
+   "prizeRandomness": "63e475de655cab99b8e4a0751ff272a4563dc9760ca0622c8ee7bde5e2c486ba",
+   "prizePool": [
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los500",
+     "name": "Stírací los 500 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los200",
+     "name": "Stírací los 200 Kč",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 4
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "9152b2b8ce83209a5bed83ee738f6c082ae51bf48ce8d29d68e7ec17ec4d5e98",
+   "prizeIndex": 7
+  },
+  {
+   "no": 37,
+   "round": 33532690,
+   "randomness": "9eb5cf874332683b2f38341977b166ad6e1ecdce6995a2ba1e7a9bbed7ca39c4",
+   "dano": 500,
+   "poolSize": 464,
+   "hash": "5f94e71c4cdf4dc479e9c241dadc38a7176c7500addaf47c806cffefb9366649",
+   "index": 169,
+   "number": 186,
+   "stav": "pryc",
+   "ts": 1793401434912,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 38,
+   "round": 33532703,
+   "randomness": "aaf8dabe081dbf61769f84cfeaf0ed20488ddaa5c97671724ad28640e2229b58",
+   "dano": 500,
+   "poolSize": 463,
+   "hash": "abd968d0e576997efb749f1cbe9c9dbf2a78a1ef4aec3f036c21e0c753de2483",
+   "index": 410,
+   "number": 447,
+   "stav": "pryc",
+   "ts": 1793401473453,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 39,
+   "round": 33532710,
+   "randomness": "f7018b2dfc0e0a04a7e5d9d0fc221432906d3bacb5c222fc2490b59c2e0e53bc",
+   "dano": 500,
+   "poolSize": 462,
+   "hash": "3a181c5ad0b7bae8e9800875882852cd59d9707576bcfad5d1ce458d8bec694b",
+   "index": 161,
+   "number": 177,
+   "stav": "pryc",
+   "ts": 1793401494453,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 40,
+   "round": 33532724,
+   "randomness": "bfa84fbf5d8f17d9abb9b419a459547533a39823afb5deeb693cce4b5ca288c6",
+   "dano": 500,
+   "poolSize": 461,
+   "hash": "5c7e09c10d3fe404583f7ce4b099f5663e79b901bfe612b23b7f5efbd399aab4",
+   "index": 271,
+   "number": 299,
+   "stav": "pryc",
+   "ts": 1793401536453,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 41,
+   "round": 33532733,
+   "randomness": "6bee5de13e58bf7c082abafacbc7c697cc2ad57444076273c4debe6cf3f6ce05",
+   "dano": 500,
+   "poolSize": 460,
+   "hash": "bcdd0e2abde5ae2189087ef3ebf30a04c0df1c55129d9e808a517f00e3ab4c0c",
+   "index": 252,
+   "number": 279,
+   "stav": "pryc",
+   "ts": 1793401563478,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 42,
+   "round": 33532743,
+   "randomness": "be32ecc15dd09b6431c5280a1babe1c94dc59884c362d092ead165f89e5e5449",
+   "dano": 500,
+   "poolSize": 459,
+   "hash": "835f094962c9a964e4bf77d358962f48e9b608aac7370cce1aa2750dcf097021",
+   "index": 207,
+   "number": 230,
+   "stav": "pryc",
+   "ts": 1793401593907,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 43,
+   "round": 33532753,
+   "randomness": "cb64da96e1b2a1f9711e1c8b2d18af6a7fe430ab3675b9bbcb06531130f41db2",
+   "dano": 500,
+   "poolSize": 458,
+   "hash": "a7fadf292f96f91472c03a5b7d550262fb83ce4b45800bad18306c77e9456420",
+   "index": 436,
+   "number": 478,
+   "stav": "tady",
+   "ts": 1793401623456,
+   "prizeId": "los500",
+   "prize": "Stírací los 500 Kč",
+   "tadyTs": 1793401654067,
+   "prizeRound": 33532765,
+   "prizeRandomness": "4ff681c3cf62d36e47c3a92653727827455ca4391da70dd7cea586e184161656",
+   "prizePool": [
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los500",
+     "name": "Stírací los 500 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "los200",
+     "name": "Stírací los 200 Kč",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "33248f5a7f5c79b4ce2a2691ba013a3064ff66d7942a0cc1c81610f72e713fc8",
+   "prizeIndex": 2
+  },
+  {
+   "no": 44,
+   "round": 33532793,
+   "randomness": "465205a2844682234c9b358fe1e36c7c467041566c390a83105ccf2d616f8bb1",
+   "dano": 500,
+   "poolSize": 457,
+   "hash": "f643a2b257841822e27cc03a98a2b8f69692175afe0a669e2f072e86186f2d4d",
+   "index": 134,
+   "number": 146,
+   "stav": "tady",
+   "ts": 1793401743920,
+   "prizeId": "lizatka",
+   "prize": "Lízátka",
+   "tadyTs": 1793401770260,
+   "prizeRound": 33532803,
+   "prizeRandomness": "877b0a76b9c093acc3348496cf0696917e97df567dc71261659b422d213f8634",
+   "prizePool": [
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "0ea4021be3b1540a55eee4abb7933df9eee426224adeb4c59af319bfd346d067",
+   "prizeIndex": 8
+  },
+  {
+   "no": 45,
+   "round": 33532813,
+   "randomness": "13884760072d97f3de2b9d9876df527789eddb39584df06cd4a0cf3f876501d0",
+   "dano": 500,
+   "poolSize": 456,
+   "hash": "0edf609db5cca5e2a8e9b63846d190611a3c9ae9c2facab60beb3f2893896b36",
+   "index": 302,
+   "number": 339,
+   "stav": "pryc",
+   "ts": 1793401803456,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 46,
+   "round": 33532823,
+   "randomness": "0f2551f54287b857004eadaa75f23b0057e6aafcdea385d12f1fcdfcdb597bcd",
+   "dano": 500,
+   "poolSize": 455,
+   "hash": "20297972225caf452551451f7c92f72f6ae9e8fd0e6758b742937afa396e3f1c",
+   "index": 110,
+   "number": 121,
+   "stav": "tady",
+   "ts": 1793401833455,
+   "prizeId": "lizatka",
+   "prize": "Lízátka",
+   "tadyTs": 1793401850202,
+   "prizeRound": 33532830,
+   "prizeRandomness": "dcdfd00960125688cb6c75b68f92736e889d6d0680ba429030717bd7bff26e97",
+   "prizePool": [
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    },
+    {
+     "id": "lizatka",
+     "name": "Lízátka",
+     "short": "",
+     "left": 2
+    }
+   ],
+   "prizeHash": "9ad2e8aefc33dbbd75a615592aa311facfe452e8d5f65ffa85b3151e81755263",
+   "prizeIndex": 8
+  },
+  {
+   "no": 47,
+   "round": 33532840,
+   "randomness": "c5a6a11ce7e2656fc507f60c38d3e6cd6819e93c5cf495243cc5b2538ded4e1e",
+   "dano": 500,
+   "poolSize": 454,
+   "hash": "306437975ca2ac82c05c64c3842508476b56bed7e9ba2268899b45c8cc3ee1b6",
+   "index": 278,
+   "number": 311,
+   "stav": "pryc",
+   "ts": 1793401884454,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 48,
+   "round": 33532851,
+   "randomness": "93a0d7a4f648745158551c06a35de5db3cbea1e9142bcc18c82423eb4ed95e79",
+   "dano": 500,
+   "poolSize": 453,
+   "hash": "2bada23ee24dc898ee146c8caeefe00c464c0ac4737a1b754468db0a63dfb49d",
+   "index": 419,
+   "number": 465,
+   "stav": "tady",
+   "ts": 1793401917913,
+   "prizeId": "los1000",
+   "prize": "Stírací los 1 000 Kč",
+   "tadyTs": 1793401945434,
+   "prizeRound": 33532862,
+   "prizeRandomness": "35091433326703839d580fae7b5a7c46620ed7a441490e381dcf95b8504ec2ae",
+   "prizePool": [
+    {
+     "id": "los1000",
+     "name": "Stírací los 1 000 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "cash500",
+     "name": "500 Kč na účet / cash",
+     "short": "",
+     "left": 2
+    },
+    {
+     "id": "los100",
+     "name": "Stírací los 100 Kč",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "93a03487ca36e9ac169ceeead5fa7716d24074150cbfd903dc9c1ac1ed391fac",
+   "prizeIndex": 0
+  },
+  {
+   "no": 49,
+   "round": 33532894,
+   "randomness": "c3c0d332438023bf4dfe93102b731e02599f0508617c3a6cfbb0cec6ff37aa32",
+   "dano": 500,
+   "poolSize": 452,
+   "hash": "9a09ca0d95e4c03b07a5f1e14d370281ddd15de4069524709c8da537e8ba3048",
+   "index": 0,
+   "number": 1,
+   "stav": "pryc",
+   "ts": 1793402046454,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 50,
+   "round": 33532904,
+   "randomness": "b458b8ffd35e8d29f83200dfec262a61b6cb97d1d8b22037f5e466aa857d765d",
+   "dano": 500,
+   "poolSize": 451,
+   "hash": "c8901e7a8deeeb5385c6992bf229039789fba1183034970d4714515c58add6b8",
+   "index": 158,
+   "number": 178,
+   "stav": "pryc",
+   "ts": 1793402076454,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 51,
+   "round": 33532934,
+   "randomness": "f8e44edaf8244c3a5b2f082ff3557d5607dfd822b7c6ca27f5dbb5666f2305f8",
+   "dano": 500,
+   "poolSize": 450,
+   "hash": "5ba6adbda9bb4b1136d16be5c3d6e7a4b4db05883e511a8a6232b2010a3f9de7",
+   "index": 175,
+   "number": 198,
+   "stav": "tady",
+   "ts": 1793402166909,
+   "prizeId": "bonbony",
+   "prize": "Bonbony",
+   "tadyTs": 1793402200580,
+   "prizeRound": 33532947,
+   "prizeRandomness": "8a9cbf6f21a7e70bfb7c8f794d552cdd947128b7418c99706715d89dce7984e5",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 5
+    }
+   ],
+   "prizeHash": "0fe2e916ac056242a99a8b8b9f5b09063069ade87846210b28d40498531c892d",
+   "prizeIndex": 4
+  },
+  {
+   "no": 52,
+   "round": 33532953,
+   "randomness": "7a022f8d6f24778983c2beee1a1ab886b475e93574c208e09c9fcae2e1e278e3",
+   "dano": 500,
+   "poolSize": 449,
+   "hash": "80d430ea8735fac36ec316b07a7765c95535e8d85eaa6b9c42d771d54a77b10a",
+   "index": 36,
+   "number": 42,
+   "stav": "tady",
+   "ts": 1793402223454,
+   "prizeId": "bonbony",
+   "prize": "Bonbony",
+   "tadyTs": 1793402255592,
+   "prizeRound": 33532965,
+   "prizeRandomness": "2038d6c400fc60cec67d41ddf08d0b24905e6d29456724862adeb26bf978cdb7",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 4
+    }
+   ],
+   "prizeHash": "8af7b4a9916c5afca61a38a539da53e293c8adc8c0f643548907fae93632f478",
+   "prizeIndex": 4
+  },
+  {
+   "no": 53,
+   "round": 33532974,
+   "randomness": "2fa8e2a553c60b8c1796efecedb18e51cd0d2ee69a5861a8b906c2f8cbed3615",
+   "dano": 500,
+   "poolSize": 448,
+   "hash": "6309dd1beedc1370df12be5bdc8484efdc3ab697f412a2d08527bda1b7548e3d",
+   "index": 125,
+   "number": 140,
+   "stav": "pryc",
+   "ts": 1793402286913,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 54,
+   "round": 33532994,
+   "randomness": "3664eacab3865f6c077101b8b7d917eafa781a5ff812d2d1297fca7db4b0c26d",
+   "dano": 500,
+   "poolSize": 447,
+   "hash": "57542b4b0b2a7ec2023e7c4ead1a29076399cb57fc9287905c3f52dcdf973ce2",
+   "index": 169,
+   "number": 194,
+   "stav": "tady",
+   "ts": 1793402346454,
+   "prizeId": "kondomy",
+   "prize": "Kondomy",
+   "tadyTs": 1793402370020,
+   "prizeRound": 33533003,
+   "prizeRandomness": "baac779e943a827fb9656d01716202835d3a447d50d289ab2b2536dbdf42a0f1",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "kondomy",
+     "name": "Kondomy",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 1
+    }
+   ],
+   "prizeHash": "b264fd15db085bde5b5b24817dc1477a7505ad6cbba1e05a198665bf072084b7",
+   "prizeIndex": 3
+  },
+  {
+   "no": 55,
+   "round": 33533009,
+   "randomness": "8b103cfdb4bc02f34ed570b68b0966bfc802ac3e770161df7f395a9b3ab6018a",
+   "dano": 500,
+   "poolSize": 446,
+   "hash": "1aa9adb3265e5e5c30773d2d31065ef8854e705ca9149e9163146175816ff9f0",
+   "index": 238,
+   "number": 274,
+   "stav": "tady",
+   "ts": 1793402391924,
+   "prizeId": "bonbony",
+   "prize": "Bonbony",
+   "tadyTs": 1793402408786,
+   "prizeRound": 33533016,
+   "prizeRandomness": "5dbb2fa28b1251a5c2abad6637c76cc69c54b8bbb8f3a357f8b5d6431352e57e",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "bonbony",
+     "name": "Bonbony",
+     "short": "",
+     "left": 1
+    }
+   ],
+   "prizeHash": "dae18cc0a8f0ad2e767da69a079fdcb3d9d048adf9a00e065facc088a6d25c0f",
+   "prizeIndex": 3
+  },
+  {
+   "no": 56,
+   "round": 33533021,
+   "randomness": "2b8937f4848e7e09db3503d4cdab09139c17a3d1326eaaf3c986ed390b8e0f6f",
+   "dano": 500,
+   "poolSize": 445,
+   "hash": "49d380cab0a33b28645d24a65cc40efb685c23ac3db012d27e85d5a6eeebd284",
+   "index": 256,
+   "number": 295,
+   "stav": "tady",
+   "ts": 1793402427903,
+   "prizeId": "chupito",
+   "prize": "Poukaz na 5× Chupito od Animebaru",
+   "tadyTs": 1793402456288,
+   "prizeRound": 33533032,
+   "prizeRandomness": "b07ffc3e6b20cbb4a5414d970513e1ab761bafcabdd81a725afcadebd2554864",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 3
+    }
+   ],
+   "prizeHash": "6c62070ca90ad5c6af3d9595faf41b7c9587542a97dc7c578304e8d5f43fa317",
+   "prizeIndex": 2
+  },
+  {
+   "no": 57,
+   "round": 33533036,
+   "randomness": "8f29e90904c3897aa2d84b35ebc2c2745b4e01c80e60574726b1dd9ca18e44bb",
+   "dano": 500,
+   "poolSize": 444,
+   "hash": "c1fcd2c1edb91526572db2e3ae1d67715df4343b9b6461919a5ca5d524a080a1",
+   "index": 421,
+   "number": 476,
+   "stav": "tady",
+   "ts": 1793402472455,
+   "prizeId": "chupito",
+   "prize": "Poukaz na 5× Chupito od Animebaru",
+   "tadyTs": 1793402503707,
+   "prizeRound": 33533048,
+   "prizeRandomness": "7265d6a1a32279b5d1a9738fb6229a8ea7ed7f8f8136fc6f916e4dd9684ce09d",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 2
+    }
+   ],
+   "prizeHash": "de6485a961743951f15f797d3772575dee7b97e736a3fe7f11d7014e45117fc4",
+   "prizeIndex": 2
+  },
+  {
+   "no": 58,
+   "round": 33533053,
+   "randomness": "8763e1a62515c7e825a34d997e3b3d13654d46c7b44702aae312189ea2c167ae",
+   "dano": 500,
+   "poolSize": 443,
+   "hash": "16cc1d79ba8c450a503e9056d13fd72c45aa57781c40e81252ae036a07c6a518",
+   "index": 352,
+   "number": 404,
+   "stav": "tady",
+   "ts": 1793402523916,
+   "prizeId": "avanti",
+   "prize": "Podepsaná flaška Avanti od Opata",
+   "tadyTs": 1793402558378,
+   "prizeRound": 33533066,
+   "prizeRandomness": "a0581554c90edb1ebe8a994a676abdd11672030efafb4b2dca59af3c77000c58",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    },
+    {
+     "id": "chupito",
+     "name": "Poukaz na 5× Chupito od Animebaru",
+     "short": "",
+     "left": 1
+    }
+   ],
+   "prizeHash": "5ada1babe695f7ee3db3567a5c5ebcd927469c2a9cb812ded45bcf104a2c3d9a",
+   "prizeIndex": 0
+  },
+  {
+   "no": 59,
+   "round": 33533078,
+   "randomness": "75fd21ab35ba95667615303cde01e64af20ee1c5a6de23720061840a4f11e007",
+   "dano": 500,
+   "poolSize": 442,
+   "hash": "59a7737938c30cfeaf7fa1839c63d2537a78f32073f64ebec32127d169fa05e0",
+   "index": 124,
+   "number": 139,
+   "stav": "tady",
+   "ts": 1793402598454,
+   "prizeId": "avanti",
+   "prize": "Podepsaná flaška Avanti od Opata",
+   "tadyTs": 1793402624467,
+   "prizeRound": 33533088,
+   "prizeRandomness": "9812d66b135de71c46cb3274e315e2703c846653e66740045731866d85890fde",
+   "prizePool": [
+    {
+     "id": "avanti",
+     "name": "Podepsaná flaška Avanti od Opata",
+     "short": "",
+     "left": 1
+    },
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    }
+   ],
+   "prizeHash": "1d1a7601975725d2f423b2b87b664912be9565735b06c214f26efff095f49948",
+   "prizeIndex": 0
+  },
+  {
+   "no": 60,
+   "round": 33533096,
+   "randomness": "3113977bedbe6afa6f5c5aafe78f27b3b127adf6dc2ad91b25e6897c9a803994",
+   "dano": 500,
+   "poolSize": 441,
+   "hash": "3044a03177e54a35ab997f3e04aadd023cc722d4c0c44a5a9a9af49a367b5a05",
+   "index": 232,
+   "number": 269,
+   "stav": "tady",
+   "ts": 1793402652453,
+   "prizeId": "vstup",
+   "prize": "Vstup zdarma na další IRL Show",
+   "tadyTs": 1793402679888,
+   "prizeRound": 33533107,
+   "prizeRandomness": "46a504b7c4b108a6a49ca51b677d23042eb47691eee66bc5e45a93bd64e77289",
+   "prizePool": [
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 3
+    }
+   ],
+   "prizeHash": "1ab81ad1e4ab8319291dff514e733d6f6b2fb6b9850c5f97e1e093bf9ff92ac6",
+   "prizeIndex": 0
+  },
+  {
+   "no": 61,
+   "round": 33533128,
+   "randomness": "d9a736e5bde25740276d83ae79f3022ac5ad133da57444d86ca1827d3f876c39",
+   "dano": 500,
+   "poolSize": 440,
+   "hash": "e2ac0cd6d9cd6941f12a7c00e6cf864116d354c3957b4d4e3eacc1d2d137a8a9",
+   "index": 361,
+   "number": 416,
+   "stav": "tady",
+   "ts": 1793402748453,
+   "prizeId": "vstup",
+   "prize": "Vstup zdarma na další IRL Show",
+   "tadyTs": 1793402769349,
+   "prizeRound": 33533136,
+   "prizeRandomness": "c67d1bc21cae6dfb290ce1fd7f9ae78c8eaae094ccfb53b0b5ae1ca54b54ad9e",
+   "prizePool": [
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 2
+    }
+   ],
+   "prizeHash": "21c86bf135bafd1cf0ad40544771c7b6ca1c05577c3d567b666f9dd6080ffcac",
+   "prizeIndex": 0
+  },
+  {
+   "no": 62,
+   "round": 33533152,
+   "randomness": "0ad91aa3de2be46501e46bb83c53b87706bdb0182fa0727f1e2e4294c71aa108",
+   "dano": 500,
+   "poolSize": 439,
+   "hash": "0a35aa32b2fcc2d08f1c6750847881234bc210b83fd24ea940b911b7ff598d42",
+   "index": 104,
+   "number": 117,
+   "stav": "tady",
+   "ts": 1793402820454,
+   "prizeId": "vstup",
+   "prize": "Vstup zdarma na další IRL Show",
+   "tadyTs": 1793402856614,
+   "prizeRound": 33533166,
+   "prizeRandomness": "e8156bc96979bb86a1886f3a95367c9bfb5c7f4d672ea0b758a3ec7468207276",
+   "prizePool": [
+    {
+     "id": "vstup",
+     "name": "Vstup zdarma na další IRL Show",
+     "short": "",
+     "left": 1
+    }
+   ],
+   "prizeHash": "6050166b464768611de633471f370b71a76415688184b06132c15c23d7282f76",
+   "prizeIndex": 0
+  },
+  {
+   "no": 63,
+   "round": 33533176,
+   "randomness": "66e27389a53bad8e4680edd4fdcdabb0cd3d02086d3a5d48e587014fac26af30",
+   "dano": 500,
+   "poolSize": 438,
+   "hash": "c7459d1a646460f7afd8df1b24f375590a18be4df07edfab63fb059294633ee4",
+   "index": 268,
+   "number": 313,
+   "stav": "tady",
+   "ts": 1793402892915,
+   "prizeId": null,
+   "prize": "",
+   "tadyTs": 1793402911434
+  },
+  {
+   "no": 64,
+   "round": 33721686,
+   "randomness": "5a03f089edcd7ce72d8ba3a9f97fa8db3c5104556c88cea8ad9d511acd8cb568",
+   "dano": 500,
+   "poolSize": 437,
+   "hash": "ffebb8d6157263da080246dd6059e37aa98d9f7ccba67d874aa9741ddfb5534c",
+   "index": 410,
+   "number": 471,
+   "stav": "pryc",
+   "ts": 1793968422455,
+   "prizeId": null,
+   "prize": ""
+  },
+  {
+   "no": 65,
+   "round": 33721706,
+   "randomness": "daa0c75cd246b6b85fe0b97fab942810b8abbc7e211d0adcf50b9c59fc17e904",
+   "dano": 500,
+   "poolSize": 436,
+   "hash": "ed13c6cff16aeeb95d0d9dc12bdf40cf893d41f31b1159722de22043b2b80afe",
+   "index": 46,
+   "number": 55,
+   "stav": "pryc",
+   "ts": 1793968482455,
+   "prizeId": null,
+   "prize": "",
+   "auto": true
+  }
+ ]
+}

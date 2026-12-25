@@ -1,63 +1,41 @@
-# Tombola · Opat IRL Halloween Joker Party
+# Fair raffle for a Halloween party
 
-> **Jednorázový zábavný projekt pro kamaráda.** Losování tomboly na jednu Halloween párty (30. 10. 2026).
-> Není to produkt ani portfolio. Kód je veřejný z jediného důvodu: **aby si každý mohl ověřit,
-> že losování není nastavené (rigged) a šance jsou opravdu náhodné.**
->
-> 🚧 **Stav: ještě není úplně hotové.** Čekám na další pokyny od člověka, pro kterého to dělám. Detaily se můžou změnit.
+[![verify](https://github.com/zenkovski/opat-irl-tombola/actions/workflows/verify.yml/badge.svg)](https://github.com/zenkovski/opat-irl-tombola/actions/workflows/verify.yml)
 
-> **EN — One-off fun project for a friend.** A raffle draw for a single Halloween party (30 Oct 2026).
-> Not a product, not a portfolio piece. The code is public for one reason only: **proof that the draw
-> is not rigged and every ticket has a fair, random chance.**
->
-> 🚧 **Status: work in progress.** Waiting for further instructions from the person who asked for it. Details may still change.
+A friend had a party with a raffle on 30 October 2026. I made the draw. The code is public for one reason: anyone can check that nobody picked the winners. [Česky](README.cs.md)
 
-<details>
-<summary><b>For AI agents / reviewers — quick facts</b></summary>
+**Status: finished.** 65 tickets were drawn and 21 prizes were won. All 65 draws can be recomputed.
 
-- **Status:** work in progress, waiting for the organiser's final requirements. The fairness logic itself (below) is in place.
-- **Purpose:** public, verifiable proof of fairness for a one-time party raffle. No ongoing maintenance planned.
-- **Randomness source:** [drand](https://drand.love) public beacon (League of Entropy). Nobody, including the organiser, knows it in advance.
-- **Anti-cherry-picking:** the round used is always `latest round + 2` at the moment of the button press.
-- **Ticket pick:** `SHA-256(randomness + ":" + index) mod remaining_tickets`. **Prize pick:** a fresh drand round, `SHA-256(randomness + ":cena:" + index) mod wheel_slots`, all slots equal size.
-- **Single source of truth:** `losovani-core.js` runs both on the server and in the browser.
-- **Verify:** `node overit.js` (Node 18+) re-fetches every drand round and recomputes all draws.
-- **Secrets:** the draw password comes from env `LOS_HESLO`; no secrets in the repo.
-- **Scope:** small, intentionally simple, Czech-language. Judge it as a fair-draw proof, not as a showcase.
-
-</details>
-
----
-Kód losování tomboly, které běží na **https://opat-irl.cz/losovani**.
-Je tady veřejně, aby bylo vidět, že losování není nastavené.
-
-## Jak to funguje
-
-1. **Náhodu nedáváme my.** Bereme ji z [drand](https://drand.love). Je to veřejný zdroj náhody. Každé 3 sekundy vydá nové číslo.
-   Provozuje ho League of Entropy (Cloudflare, EPFL, Protocol Labs a další). Dopředu ho nezná nikdo.
-2. **Na „dobré“ číslo se nedá čekat.** Vždy se použije kolo drand, které vyjde až po stisku tlačítka (`poslední kolo + 2`).
-3. **Losy** mají trojmístná čísla 100–999. Všech 300 čísel je předem v `losy.json` (v pořadí, jak jsou ve stohu).
-4. **Hrací automat = číslo losu.** Ve hře jsou rozdané losy bez těch, co už padly:
-   `los = losy_ve_hře[ SHA-256(náhoda + ":" + pořadí) mod počet_losů ]`
-5. Majitel losu má 30 s, aby se přihlásil. Jinak se los přeskočí (skip).
-6. **Kolo štěstí = cena**, až po přihlášení a z **nového** kola drand. Všechna pole kola jsou stejně velká:
-   `cena = pole_kola[ SHA-256(nová_náhoda + ":cena:" + pořadí) mod počet_polí ]`
-7. Válce a kolo jen ukazují výsledek, který je spočítaný dřív.
-
-## Soubory
-
-- `losovani-core.js` — celý výpočet. Stejný soubor běží na serveru i v prohlížeči (tlačítko „Ověřit“ na webu).
-- `api/draw.js` — serverová část (bere kolo drand, ukládá seznam losování).
-- `losy.json` — čísla všech 300 losů.
-- `overit.js` — ověření z počítače.
-
-## Ověř si to sám
-
-Na webu klikni na **„Jak to funguje · Ověřit“**. Nebo v počítači s Node.js 18+:
-
+## Check it yourself
+You need Node.js 18 or newer.
 ```
-node overit.js
+node overit.js               # the list from the party website
+node overit.js zaznam.json   # the copy saved in this repo
 ```
+The script downloads each random number straight from its public source and computes every ticket and prize again. GitHub does the same on every change here.
 
-Skript stáhne veřejný seznam losování z `https://opat-irl.cz/api/draw` a čísla losů z webu (a porovná je s `losy.json`),
-ke každému losování stáhne kolo drand přímo z Cloudflare a všechno přepočítá.
+## How it works
+1. **The randomness is not ours.** It comes from [drand](https://drand.love), a public source that gives a new number every 3 seconds. The League of Entropy runs it (Cloudflare, EPFL, Protocol Labs and others).
+2. **You cannot wait for a good number.** The draw uses a number that comes out only after the button is pressed (`latest round + 2`).
+3. **Ticket.** There were 500 tickets, 1 to 500. Tickets already drawn are out:
+   `ticket = tickets_in_play[ SHA-256(randomness + ":" + draw_number) mod count ]`
+4. **30 seconds to answer.** If the owner does not come, the ticket is skipped.
+5. **Prize.** It uses a new random number. Every remaining piece has the same chance, so a prize with more pieces comes up more often:
+   `prize = pieces[ SHA-256(new_randomness + ":cena:" + draw_number) mod pieces_left ]`
+
+## Good to know
+- The rules changed the day before the party: 500 tickets instead of 300, and equal chances for each piece instead of each kind of prize. This repo showed the old rules until 25 December 2026, so the check wrongly reported errors for some prizes. The website had the right rules during the party.
+- The list was reset six times before the first draw. The times are in `zaznam.json` under `resets`. It was never reset after that.
+- Two draws are from 6 November, after the party. Nobody answered, so nothing was won.
+- What the check cannot show: whether the owner of a skipped ticket was in the room. People at the party saw that.
+
+## Files
+| File | What it is |
+|---|---|
+| `losovani-core.js` | the whole calculation. The website and the check use the same rules. The check here also tests the order of the draws |
+| `api/draw.js` | the server part as it ran at the party. It needs other files of the website, so it does not run alone |
+| `losy.json` | the order of the 500 tickets |
+| `zaznam.json` | the record of all draws |
+| `overit.js` | the check |
+
+The comments in the code are in Czech. MIT licence.
